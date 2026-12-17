@@ -50,22 +50,11 @@ Copy `skills/ai-meeting-notes/` into `~/.gemini/config/skills/`, `~/.claude/skil
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-meeting-notes/SKILL.md` and bilingual templates in `skills/ai-meeting-notes/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"Người dùng cần tóm tắt cuộc họp và liệt kê việc cần làm từ transcript, ghi chú rời rạc hoặc tóm tắt hội thoại"*
 - *"Cần tách bạch giữa thông tin trao đổi, quyết định đã chốt (Decisions Made) và câu hỏi còn mở (Open Questions)"*
 - *"Cần lập bảng Action Items có người phụ trách, hạn chót, mức ưu tiên và điểm nghẽn (blocker)"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
