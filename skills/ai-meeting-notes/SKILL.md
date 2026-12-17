@@ -18,6 +18,8 @@ metadata:
 
 # AI Meeting Notes
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng giúp **Nhóm dự án** chuyển đổi bản ghi chép thô hoặc transcript cuộc họp thành biên bản hành động chuẩn xác, không bỏ sót quyết định và trách nhiệm thực thi.
 
 ## Khi nào kích hoạt (When to Use)
