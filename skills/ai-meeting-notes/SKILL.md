@@ -16,7 +16,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Meeting Notes (AI-17)
+# AI Meeting Notes
 
 Kỹ năng giúp **Nhóm dự án** chuyển đổi bản ghi chép thô hoặc transcript cuộc họp thành biên bản hành động chuẩn xác, không bỏ sót quyết định và trách nhiệm thực thi.
 
@@ -64,7 +64,7 @@ Kỹ năng giúp **Nhóm dự án** chuyển đổi bản ghi chép thô hoặc 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 
 1. **Thông tin chung (Meeting Header)**: Chủ đề, ngày/giờ, thành phần tham dự, mục tiêu cuộc họp.
-2. **Tóm tắt điều hành (Executive Summary)**: 3–4 câu ngắn gọn nêu kết quả quan trọng nhất của buổi họp.
+2. **Tóm tắt điều hành (Executive Summary)**: 3-4 câu ngắn gọn nêu kết quả quan trọng nhất của buổi họp.
 3. **Nhật ký quyết định (Decisions Made)**: Danh sách các quyết định đã chốt kèm lý do và người xác nhận.
 4. **Bảng việc cần làm (Action Items Table)**: Bảng markdown gồm `Task | Owner | Deadline | Priority | Blocker`.
 5. **Câu hỏi mở & Điểm nghẽn (Open Questions & Blockers)**: Các vấn đề cần xử lý tiếp theo.

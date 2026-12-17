@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Meeting Notes (AI-17)
+# Templates & Worked Example - AI Meeting Notes
 
 ## Template 1: Biên bản Cuộc họp Chuẩn (Standard Meeting Minutes)
 
@@ -12,7 +12,7 @@
 - [Kết quả chính 2]
 
 ## 2. Nhật ký quyết định (Decisions Made)
-1. **[Quyết định 1]** — Lý do: [ngắn gọn] *(Xác nhận: [Tên])*
+1. **[Quyết định 1]** - Lý do: [ngắn gọn] *(Xác nhận: [Tên])*
 
 ## 3. Bảng việc cần làm (Action Items)
 | Task | Owner | Deadline | Priority | Blocker |
@@ -47,8 +47,8 @@ Mọi người phản hồi giúp nếu cần điều chỉnh hạn chót nhé!
 
 - **Tóm tắt điều hành**: Nhóm thống nhất giữ nguyên luồng thanh toán 2 bước để kịp lịch phát hành ngày 25/10 và chuyển tính năng lưu thẻ sang Sprint 13.
 - **Nhật ký quyết định**:
-  1. **Dùng cổng thanh toán VNPAY QR làm mặc định** — Lý do: Tỷ lệ hoàn tất đơn hàng tuần qua cao hơn 18% *(Xác nhận: Anh Minh - PM)*.
-  2. **Hoãn tính năng "Lưu thẻ tự động" sang Sprint 13** — Lý do: Chưa hoàn tất chứng chỉ bảo mật từ đối tác *(Xác nhận: Cả nhóm)*.
+  1. **Dùng cổng thanh toán VNPAY QR làm mặc định** - Lý do: Tỷ lệ hoàn tất đơn hàng tuần qua cao hơn 18% *(Xác nhận: Anh Minh - PM)*.
+  2. **Hoãn tính năng "Lưu thẻ tự động" sang Sprint 13** - Lý do: Chưa hoàn tất chứng chỉ bảo mật từ đối tác *(Xác nhận: Cả nhóm)*.
 - **Bảng việc cần làm**:
 
 | Task | Owner | Deadline | Priority | Blocker |

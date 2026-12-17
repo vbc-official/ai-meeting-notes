@@ -1,6 +1,6 @@
-# AI Meeting Notes (`AI-17`)
+# AI Meeting Notes
 
-> **Tóm tắt cuộc họp và liệt kê việc cần làm.** — Dành cho **Nhóm dự án** | Phân nhóm: **Tiềm năng** | Danh mục: `Business, Documents`
+> **Tóm tắt cuộc họp và liệt kê việc cần làm.** - Dành cho **Nhóm dự án** | Phân nhóm: **Tiềm năng** | Danh mục: `Business, Documents`
 
 Tóm tắt cuộc họp và liệt kê việc cần làm.
 
@@ -24,8 +24,8 @@ Tóm tắt cuộc họp và liệt kê việc cần làm.
 
 ## Tài liệu bên trong
 
-- [skills/ai-meeting-notes/SKILL.md](./skills/ai-meeting-notes/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-meeting-notes/references/templates.md](./skills/ai-meeting-notes/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-meeting-notes/SKILL.md](./skills/ai-meeting-notes/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-meeting-notes/references/templates.md](./skills/ai-meeting-notes/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +47,5 @@ Chép thư mục `skills/ai-meeting-notes/` vào thư mục skills tương ứng
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
