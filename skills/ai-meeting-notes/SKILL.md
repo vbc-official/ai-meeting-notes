@@ -1,19 +1,7 @@
 ---
 name: ai-meeting-notes
-description: >
-  Chuẩn hóa ghi chép/bản ghi âm cuộc họp thành biên bản rõ ràng: nhật ký quyết định, bảng việc cần làm (Owner/Deadline/Priority/Blocker), câu hỏi mở và tin nhắn/email theo dõi.
-  Use when summarizing meeting transcripts, extracting action items and decisions, or drafting follow-up emails and Zalo updates for project teams.
-metadata:
-  code: AI-17
-  title: "AI Meeting Notes"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Nhóm dự án"
-  score: 4
-  menu_categories:
-    - "Business"
-    - "Documents"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Meeting Notes: >
 ---
 
 # AI Meeting Notes

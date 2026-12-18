@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-meeting-notes",
-  "homepage": "https://github.com/vbc-official/ai-meeting-notes",
+  "homepage": "https://github.com/vbc-official",
   "description": "Summarize meetings and extract action items. Tóm tắt cuộc họp và liệt kê việc cần làm. Target: Project Teams / Nhóm dự án.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
