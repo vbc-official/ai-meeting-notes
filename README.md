@@ -56,6 +56,14 @@ Copy `skills/ai-meeting-notes/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Cần tách bạch giữa thông tin trao đổi, quyết định đã chốt (Decisions Made) và câu hỏi còn mở (Open Questions)"*
 - *"Cần lập bảng Action Items có người phụ trách, hạn chót, mức ưu tiên và điểm nghẽn (blocker)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Summarize meetings and extract action items
+- **Target Audience:** Project Teams
+- **Operating Manual:** See [skills/ai-meeting-notes/SKILL.md](./skills/ai-meeting-notes/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-meeting-notes to summarize meetings and extract action items."*
+
 ---
 
 ## License / Giấy phép

@@ -1,7 +1,7 @@
 ---
 name: ai-meeting-notes
 description: >-
-  Use when applying AI Meeting Notes: >
+  Use when you need to summarize meetings and extract action items | Kích hoạt khi cần tóm tắt cuộc họp và liệt kê việc cần làm.
 ---
 
 # AI Meeting Notes
